@@ -24,13 +24,47 @@ section{padding:88px 0}.section-head{max-width:690px;margin-bottom:38px}.section
 footer{border-top:1px solid var(--line);padding:30px 0;color:#92a1b7;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-brand{color:white;font:700 17px "Space Grotesk"}
 @media(max-width:900px){.links{display:none;position:absolute;top:82px;left:0;right:0;background:#09172d;padding:22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{grid-template-columns:1fr;padding-top:65px}.visual{min-height:360px}.services{grid-template-columns:repeat(2,1fr)}.split{gap:30px}.approach{grid-template-columns:repeat(2,1fr)}.contact-panel{align-items:flex-start;flex-direction:column}}
 @media(max-width:620px){.wrap{width:min(100% - 32px,var(--max))}.nav{height:72px}.brand-name{font-size:22px}.hero{padding:58px 0 65px;gap:10px;min-height:auto}h1{letter-spacing:-2.5px}.hero-copy{font-size:15px}.visual{min-height:310px}.orb{width:255px;height:255px}.core{width:145px;height:145px}.core strong{font-size:43px}.chip{padding:9px 11px;font-size:9px}.chip b{font-size:11px}.chip.one{top:25px}.chip.two{top:100px}.chip.three{bottom:22px}section{padding:65px 0}.services,.products{grid-template-columns:1fr}.service{min-height:auto}.split{grid-template-columns:1fr}.feature-visual{min-height:300px}.data-window{inset:35px 22px}.approach{grid-template-columns:1fr 1fr}.step{padding:17px}.contact-actions{width:100%}.contact-actions .btn,.contact-actions .btn-outline{flex:1}.footer-row{flex-direction:column}}
+
+/* Visual portfolio upgrade */
+.visual{background:linear-gradient(145deg,rgba(15,36,65,.55),rgba(8,19,38,.18));border:1px solid rgba(255,255,255,.12);border-radius:24px;overflow:hidden}
+.visual:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,rgba(255,107,53,.10),transparent 48%),url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80') center/cover;opacity:.18}
+.visual .orb{z-index:1}.visual .core{z-index:2}.visual .chip{z-index:3}
+.product-gallery{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:stretch}
+.dashboard-shot{position:relative;overflow:hidden;min-height:330px;border:1px solid rgba(255,255,255,.15);border-radius:16px;background:linear-gradient(145deg,#142d4d,#071326);padding:20px;box-shadow:0 22px 60px rgba(0,0,0,.24)}
+.dashboard-shot:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 90% 0,rgba(255,107,53,.17),transparent 38%);pointer-events:none}
+.dash-top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:13px;font:700 12px "Space Grotesk";color:#f4f7fb}
+.dash-top small{color:#ff9a70;font-size:9px;letter-spacing:1px}
+.dash-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:16px 0}
+.dash-kpis span{padding:12px 10px;border-radius:8px;background:rgba(69,118,173,.17);border:1px solid rgba(255,255,255,.08);font-size:9px;color:#aabbd0}
+.dash-kpis b{display:block;font:700 20px "Space Grotesk";color:white;margin-top:4px}
+.dash-lower{display:grid;grid-template-columns:1.2fr .8fr;gap:10px}
+.dash-panel{background:rgba(4,14,29,.62);border:1px solid rgba(255,255,255,.09);border-radius:8px;padding:12px;min-height:120px}
+.dash-panel strong{font:600 10px "Space Grotesk";color:#e8edf5}
+.bars{height:70px;display:flex;align-items:end;gap:7px;padding-top:10px}
+.bars i{display:block;flex:1;border-radius:4px 4px 0 0;background:linear-gradient(180deg,#ff986b,#e84b3d);height:var(--h)}
+.dash-rows{margin-top:10px}.dash-rows i{display:block;height:6px;border-radius:8px;background:rgba(157,184,216,.22);margin:9px 0}.dash-rows i:nth-child(2){width:72%}.dash-rows i:nth-child(3){width:84%}
+.mini-gallery{display:grid;grid-template-rows:1fr 1fr;gap:18px}
+.mini-shot{min-height:155px;padding:18px;border:1px solid rgba(255,255,255,.14);border-radius:15px;background:linear-gradient(135deg,rgba(21,49,82,.96),rgba(7,19,37,.96));position:relative;overflow:hidden}
+.mini-shot:after{content:"";position:absolute;width:150px;height:150px;border:1px solid rgba(255,107,53,.25);border-radius:50%;right:-50px;bottom:-75px;box-shadow:0 0 0 20px rgba(255,107,53,.04),0 0 0 42px rgba(255,107,53,.03)}
+.mini-shot h3{font:700 16px "Space Grotesk";margin:0 0 7px}.mini-shot p{font-size:11px;color:#aabbd0;max-width:250px;margin:0}.mini-stat{display:flex;gap:8px;margin-top:14px}.mini-stat span{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.08);padding:7px 9px;border-radius:6px;font-size:9px;color:#dce5f1}
+.ceo-section{display:grid;grid-template-columns:.75fr 1.25fr;gap:38px;align-items:center}
+.ceo-card{min-height:340px;border-radius:18px;border:1px solid rgba(255,255,255,.14);background:linear-gradient(145deg,#18375b,#081326);display:grid;place-items:center;position:relative;overflow:hidden}
+.ceo-card:before,.ceo-card:after{content:"";position:absolute;width:260px;height:260px;border:1px solid rgba(255,107,53,.22);border-radius:50%}
+.ceo-card:after{width:200px;height:200px}
+.ceo-initials{width:150px;height:150px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(140deg,#ff8a5b,#df4438);color:white;font:700 54px "Space Grotesk";border:8px solid rgba(255,255,255,.12);box-shadow:0 20px 60px rgba(0,0,0,.35);z-index:1}
+.ceo-caption{position:absolute;bottom:22px;text-align:center;z-index:2;font-size:10px;color:#b8c6d8;letter-spacing:1px;text-transform:uppercase}
+.ceo-copy h2{font:700 clamp(34px,4vw,48px)/1.1 "Space Grotesk";letter-spacing:-2px;margin:14px 0}
+.ceo-copy p{color:#b7c5d8;font-size:15px;line-height:1.85}
+.ceo-role{color:#ff9a70;font:700 11px "Space Grotesk";letter-spacing:1.7px;text-transform:uppercase}
+@media(max-width:760px){.product-gallery,.ceo-section{grid-template-columns:1fr}.mini-gallery{grid-template-rows:auto}.mini-shot{min-height:150px}.dashboard-shot{min-height:300px}}
+
 </style>
 </head>
 <body>
 <div class="site-bg"></div>
 <header><div class="wrap nav">
 <a class="brand" href="#home" aria-label="OBRI Tech Company home"><img class="brand-logo" src="assets/OBRI_Official_Master_Logo.png" alt="OBRI Tech Company — Building Systems. Enabling Growth."></a>
-<nav class="links" id="navlinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#solutions">Solutions</a><a href="#approach">Our Approach</a><a href="#contact">Contact</a></nav>
+<nav class="links" id="navlinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#solutions">Solutions</a><a href="#solutions">Solutions</a><a href="#showcase">Our Work</a><a href="#leadership">CEO</a><a href="#contact">Contact</a></nav>
 <a class="nav-cta" href="#contact">Start a Conversation ↗</a><button class="menu" id="menu" aria-label="Open navigation">☰</button>
 </div></header>
 <main>
@@ -57,6 +91,13 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:#92a1b7;font-size:1
 </div></section>
 <section id="approach"><div class="wrap"><div class="section-head"><div class="eyebrow">How we work</div><h2>Clear process. Useful outcomes.</h2><p>Every project starts with understanding the problem and agreeing on what success should look like.</p></div>
 <div class="approach"><article class="step"><h3>Understand</h3><p>We listen, map the challenge and identify the real needs.</p></article><article class="step"><h3>Plan</h3><p>We define scope, milestones, responsibilities and costs for approval.</p></article><article class="step"><h3>Build</h3><p>We develop, review and test the agreed solution.</p></article><article class="step"><h3>Support</h3><p>We help launch, train users and plan ongoing improvements.</p></article></div></div></section>
+
+<section id="showcase"><div class="wrap"><div class="section-head"><div class="eyebrow">A look inside the systems</div><h2>See the work behind the words.</h2><p>Purpose-built dashboards bring essential records, people, payments and assets into one clear workspace. These are illustrative interface concepts, not screenshots of released products.</p></div>
+<div class="product-gallery">
+<div class="dashboard-shot"><div class="dash-top"><span>OBRI / MANAGEMENT OVERVIEW</span><small>CONTROL CENTRE</small></div><div class="dash-kpis"><span>Employees<b>248</b></span><span>Assets<b>1,420</b></span><span>Payroll<b>KES 8.5M</b></span></div><div class="dash-lower"><div class="dash-panel"><strong>Monthly operations</strong><div class="bars"><i style="--h:42%"></i><i style="--h:68%"></i><i style="--h:55%"></i><i style="--h:82%"></i><i style="--h:72%"></i><i style="--h:96%"></i><i style="--h:78%"></i></div></div><div class="dash-panel"><strong>Quick overview</strong><div class="dash-rows"><i></i><i></i><i></i></div></div></div></div>
+<div class="mini-gallery"><article class="mini-shot"><h3>Payroll & HR</h3><p>Employee records, payslips, allowances, deductions and payroll summaries.</p><div class="mini-stat"><span>Staff records</span><span>Payroll reports</span></div></article><article class="mini-shot"><h3>Asset Register & Inventory</h3><p>Track equipment, locations, assignments, stock levels and maintenance history.</p><div class="mini-stat"><span>Asset register</span><span>Stock control</span></div></article></div>
+</div></div></section>
+<section id="leadership"><div class="wrap ceo-section"><div class="ceo-card"><div class="ceo-initials">BE</div><div class="ceo-caption">Founder & CEO portrait will be added here</div></div><div class="ceo-copy"><div class="eyebrow">Leadership</div><div class="ceo-role">Brightone Edward Odhiambo · Founder & CEO</div><h2>Technology should solve real problems and create room for progress.</h2><p>Brightone Edward Odhiambo leads OBRI Tech Company with a practical focus on building useful systems, enabling organisations to work more efficiently and making digital tools more accessible to businesses and institutions.</p><p>His direction is grounded in understanding the needs of each organisation, delivering solutions with purpose, and building lasting relationships through dependable support.</p></div></div></section>
 <section id="contact"><div class="wrap"><div class="contact-panel"><div><div class="eyebrow">Let's move your idea forward</div><h2>Have a project in mind?</h2><p>Tell us what you are trying to improve. We can discuss your needs, explore a practical solution and agree on the next step.</p></div><div class="contact-actions"><span class="btn-outline" aria-label="Contact details to be added">Contact details to be added</span><a class="btn-outline" href="#home">Back to top ↑</a></div></div></div></section>
 </main>
 <footer><div class="wrap footer-row"><div><div class="footer-brand">OBRI TECH COMPANY</div><div>Building Systems. Enabling Growth.</div></div><div>© <span id="year"></span> OBRI Tech Company. All rights reserved.</div></div></footer>
